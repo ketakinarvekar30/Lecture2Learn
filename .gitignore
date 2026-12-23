@@ -9,6 +9,11 @@ venv/
 .env.*
 !.env.example
 
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
 # Node
 node_modules/
 dist/
